@@ -1,0 +1,7 @@
+numbers = list(range(1, 21))
+selected = list(filter(lambda number: number % 3 == 0 and number % 5 == 0, numbers))
+cubes = list(map(lambda number: number ** 3, selected))
+print('Исходный список:', numbers)
+print('Делятся на 3 и 5:', selected)
+print('Кубы:', cubes)
+print('По убыванию:', sorted(cubes, reverse=True))
